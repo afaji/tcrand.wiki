@@ -1,4 +1,4 @@
-## Summary
+## TreeRandomizer
 
 TreeRandomizer randomly generates a Tree.
 
@@ -35,7 +35,15 @@ You may additionally set a property of your tree. Different from the parameter, 
 
 * **chain()** - this will generate a chain tree. i.e, the tree's depth is equal to the tree's node. This property ignores _leaf_, _depth_ and _child_ configurations
 * **star()** - this will generate a [star tree](https://en.wikipedia.org/wiki/Star_(graph_theory)). This property ignores _leaf_, _depth_ and _child_ configurations
-* **caterpillar()** - this will generate a [caterpillar tree] (https://en.wikipedia.org/wiki/Caterpillar_tree). 
+* **caterpillar()** - this will generate a [caterpillar tree] (https://en.wikipedia.org/wiki/Caterpillar_tree).
+
+
+
+## Tree
+
+Tree is a special class that holds the result of TreeRandomizer. You may simply print your result to `file` by calling `print(file = stdout)` method. This will print a tree based on this format:
+First line is an integer _N_, the number of nodes in the tree
+The next N-1 lines consists of 2 variable _a_ and _b_, where node _a_ and _b_ is directly connected.
 
 
 
