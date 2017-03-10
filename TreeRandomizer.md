@@ -11,15 +11,12 @@ This will enable TreeRandomizer and Tree class. Next, you can create your random
 ```c++
 tcrand::TreeRandomizer tree_rand;
 ```
-
-
 ### Setting Parameters
 You may set some parameters for your TreeRandomizer, by calling methods below:
 * **node(_N_)** - generated tree will have _N_ nodes
 * **depth(_D_)** -  generated tree will have depth _D_
 * **leaf(_Lmin_ , _Lmax_ )** - generated tree will have _Lmin_ to _Lmax_ leaves
 * **child(_Cmin_ , _Cmax_)** - Every internal node will have has _Cmin_ to _Cmax_ childs
-* **root(_R_)** - set your tree root to _R_. Your tree root is 0 by default
 You can chain and combine all parameters above as you like, for example:
 ```c++
 tree_rand.leaf(100, 150).node(500);
@@ -33,6 +30,10 @@ You may additionally set a property of your tree. Different from the parameter, 
 * **star()** - this will generate a [star tree](https://en.wikipedia.org/wiki/Star_(graph_theory)). This property ignores _leaf_, _depth_ and _child_ configurations
 * **caterpillar()** - this will generate a [caterpillar tree] (https://en.wikipedia.org/wiki/Caterpillar_tree).
 
+### Generate a random Tree
+After giving the configurations above as needed, you have to call `.next()` to create a random Tree object. This tree will be a rooted tree with N nodes, numbered 0 to N-1 where 0 is the root.
+
+
 ## Tree
 
 Tree is a special class that holds the result of TreeRandomizer. You may simply print your result to `file` by calling `print(file = stdout)` method. This will print a tree based on this format:
@@ -40,6 +41,7 @@ Tree is a special class that holds the result of TreeRandomizer. You may simply 
 - The next N-1 lines consist of 2 variable _path_from[i]_ and _path_to[i]_, where node _path_from[i]_ and _path_to[i]_ is directly connected.
 
 Additionally, you may call methods below:
+* **node()** - this will return an integer N, the number of nodes in your tree. Note that the number of edge is always N - 1.
 * **path()** - this will return a `tuple<vector<int> , vector<int> >` that desribe the tree's path in _path_from_ and _path_to_.
 * **pathTo()** - this will return a `vector<int>` that describe vector _path_from_
 * **pathFrom()** - this will return a `vector<int>` that describe vector _path_to_
