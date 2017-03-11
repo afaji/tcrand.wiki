@@ -14,18 +14,7 @@ tcrand is built mainly to integrate with tcframe, although you can use tcrand in
 
 just clone/download this repository, and use -I <PATH>/tcrand/include when compiling the c++ code.
 
-### Features
-
-Currently, tcrand supports data structure as follow:
-
-* String - Randomly generates a string with given parameters such as length, characters, etc.
-
-* List of String - Randomly generates a list of string.
-
-* Tree - Randomly generates a tree with given parameters such as depth, number of leaves, number of childs, etc. It also able to randomly generate trees with special properties such as star tree, caterpillar tree, binary tree, etc.
-
 ### Integration with tcframe
 
-You can easily integrate this with tcframe. See this example.
-
+You can easily integrate this with tcframe. See [this example] (https://github.com/afaji/tcrand/blob/fushar/example-tree/examples/tree/spec.cpp).
 
