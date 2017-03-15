@@ -8,10 +8,13 @@ tcrand provides you with the function below:
 * **randLongLong(A)** randomly get a long long from 0 to A-1
 * **randDouble(A, B)** randomly get a double from A to B
 * **randDouble(A)** randomly get a double from 0 to A
-* **random_subvetor(V)** randomly get a subvector from a vector V
-* **random_subvetor(V, L)** randomly get a subvector with length L from a vector V
-* **random_subvetor(V)** randomly get a subvector from a vector V
-* **random_subvetor(V, L)** randomly get a subvector with length L from a vector V
-* **random_substring(S)** randomly get a substring from a string S
-* ** random_substring(S, L)** randomly get a substring with length L from a string S
+* **randomSubvector(V)** randomly get a subvector from a vector V
+* **randomSubvector(V, L)** randomly get a subvector with length L from a vector V
+* **randomSubvector(V)** randomly get a subvector from a vector V
+* **randomSubvector(V, L)** randomly get a subvector with length L from a vector V
+* **randomSubstring(S)** randomly get a substring from a string S
+* **randomSubstring(S, L)** randomly get a substring with length L from a string S
+* **randomSubsequence(V)** randomly get a subsequence from a vector or string V
+* **randomSubsequence(V, L)** randomly get a subsequence with length L from a vector or string V
+
 
