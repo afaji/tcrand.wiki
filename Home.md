@@ -12,7 +12,7 @@ tcrand is built mainly to integrate with tcframe, although you can use tcrand in
 
 ### How to Install
 
-just clone/download this repository, and use -I <PATH>/tcrand/include when compiling the c++ code.
+just clone/download this repository, and use `-I PATH/tcrand/include` when compiling the c++ code.
 
 ### Integration with tcframe
 
