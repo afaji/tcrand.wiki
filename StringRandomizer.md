@@ -16,8 +16,8 @@ You may set some parameters for your StringRandomizer, by calling methods below:
 * **length(_N_)** - generated string's length will be exactly N
 * **length(_Nmin_, _Nmax_)** - generated string's length will be from _Nmin_ to _Nmax_
 * **charset(_E_)** - _E_ is a regex. Every characters in your string are going to match _E_.
-* **leadingCharset(_E_)** - _E_ is a regex. The first character in your string is going to match _E_.
-* **trailingCharset(_E_)** - _E_ is a regex. The last character in your string is going to match _E_.
+* **first_charset(_E_)** - _E_ is a regex. The first character in your string is going to match _E_.
+* **last_charset(_E_)** - _E_ is a regex. The last character in your string is going to match _E_.
 * **palindrome()** - generated string will be a palindrome
 
 Once you're done configuring the randomizer, call method `next() to randomly generate a string.
@@ -35,4 +35,4 @@ The code above will generate a palindrome DNA string with a length of 20. The ou
 AGGCATCCGTTGCCTACGGA
 ```
 
-If you need more complex string generator that can generate a more structured string, see GrammarRandomizer.
+If you need more complex string generator that can generate a more structured string, see CfgStringRandomizer.
