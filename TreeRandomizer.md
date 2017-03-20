@@ -19,6 +19,7 @@ You may set some parameters for your TreeRandomizer, by calling methods below:
 * **child_count(int _Cmin_ , int _Cmax_)** - Every internal node will have has _Cmin_ to _Cmax_ childs
 * **index_base(int _b_)** - set your index base to _b_. Default is 0
 * **root(int _r_)** - set your tree root to r. Default is your index base
+
 You can chain and combine all parameters above as you like, for example:
 ```c++
 tree_rand.node_count(500).leaf_count(42);
