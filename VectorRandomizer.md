@@ -1,50 +1,50 @@
-## ListRandomizer
+## VectorRandomizer
 
-ListRandomizer randomly generates a list, returned as a vector.
+VectorRandomizer randomly generates a vector.
 
 To begin, you have to include
 ```c++
-#include "tcrand/list.hpp"
+#include "tcrand/vector.hpp"
 ```
-This will enable ListRandomizer class. Next, you can create your randomizer object as follow:
+This will enable VectorRandomizer class. Next, you can create your randomizer object as follow:
 
 ```c++
-tcrand:: ListRandomizer<T> list_rand;
+tcrand:: VectorRandomizer<T> vector_rand;
 ```
 
 In this case `T` is the list type that you want to randomize, for example `int` or `string`
 
 ### Setting the Engine
 
-Setting the randomizer engine is required for ListRandomizer. This is done by calling method `engine(F)`
+Setting the randomizer engine is required for VectorRandomizer. This is done by calling method `engine(F)`
 where `F` is a functor that returns a random value of `T`. This can be defined with a function, struct, or a lambda, depends on your preferences. For example, let's generate a list of integers where each element is from 0 to 100. We can do this by:
 
 ```c++
-ListRandomizer<int> list_rand;
-list_rand.engine([]{return randInt(0, 100);} );
+VectorRandomizer<int> vector_rand;
+vector_rand.engine([]{return rand_int(0, 100);} );
 ```
 
-`randInt` is a built-in function from tcrand that you can call to randomly generates an integer. For more info on this, see Utility Functions.
+`rand_int` is a built-in function from tcrand that you can call to randomly generates an integer. For more info on this, see Utility Functions.
 
 Alternatively, if you don't prefer a lambda, you can do:
 ```c++
 int f(){
-    return randInt(0, 100);
+    return rand_int(0, 100);
 }
 
 ...
 
-ListRandomizer<int> list_rand;
-list_rand.engine(f);
+VectorRandomizer<int> vector_rand;
+vector_rand.engine(f);
 ```
 
 ### Setting Parameters
 
-The parameters you may set in ListRandomizer are:
+The parameters you may set in VectorRandomizer are:
 
 * **length(N)** your generated list will have a length of _N_
 * **unique()** your generated list's elements are unique
-* **distinctElements(D)** your generated list will have exactly _D_ distinct elements. This will conflict with `unique`
+* **distinct_elements(D)** your generated list will have exactly _D_ distinct elements. This will conflict with `unique`
 
 
 ### Examples
@@ -54,19 +54,20 @@ In this example, we want to randomly generate a vector of string, where each str
 ```c++
 	//define the object
 	StringRandomizer str_rnd;
-	ListRandomizer<string> list_rnd;
+	vectorRandomizer<string> vector_rnd;
 
 	//define the string
 	str_rnd.charset("[a-z]").length(3, 5);
 	
 	//define the list
-	list_rnd.length(20).distinctElements(5);
+	vector_rnd.length(20).distinct_elements(5);
 	
 	//embed the string randomizer into the listrandomizer
-	list_rnd.engine( [&] {return str_rnd.next();} );
+	vector_rnd.engine( [&] {return str_rnd.next();} );
 
 	//obtain and print the result
-	vector<string> res = list_rnd.next();
+	vector<string> res = vector_rnd.next();
 	for (string v:res)
 		cout<<v<<endl;
+
 ```
