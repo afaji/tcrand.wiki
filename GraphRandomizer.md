@@ -20,6 +20,7 @@ You may set some parameters for your GraphRandomizer, by calling methods below:
 * **component_count(_C_)** - generated graph will have _C_ [components](https://en.wikipedia.org/wiki/Connected_component_(graph_theory)). The number of component is 1 by default.
 * **scc_count(_C_)** - generated graph will have exactly _C_ [strongly connected components(https://en.wikipedia.org/wiki/Strongly_connected_component). This is only applicable on directed graph. If this parameter is not set, the number of scc can be any.
 * **multigraph()** - enable [multigraph](https://en.wikipedia.org/wiki/Multigraph). i.e. multiple edges with same end nodes.
+* **index_base(b)** - set your index base to b. Default is 0
 
 You can chain and combine all parameters above as you like, for example:
 ```c++
